@@ -94,7 +94,7 @@ const getProjectCategory = async () => {
 const getProject = async () => {
   const query = gql`
     query Project {
-      projects {
+      projects (first: 1000) {
         id
         title
         image {
